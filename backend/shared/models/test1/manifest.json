@@ -1,0 +1,37 @@
+{
+  "model_id": "test1",
+  "name": "Model Testowy (Mock)",
+  "description": "Nic nie robi, służy do testowania przepływu danych i ładowania.",
+  "requires_load": true,
+  
+  "key_value_title": "Status Systemu (KV)",
+  "artifacts_title": "Artefakty Testowe",
+
+  "parameters": [
+    {
+      "name": "sleep_time",
+      "type": "float",
+      "default": 0.1,
+      "min": 0.0,
+      "max": 20.0,
+      "ui": { 
+        "widget": "slider", 
+        "label": "Czas uśpienia",
+        "step": 0.1 
+      }
+    }
+  ],
+
+  "table_columns": [
+    { 
+      "name": "status", 
+      "type": "string", 
+      "description": "Aktualny stan przetwarzania" 
+    },
+    { 
+      "name": "is_test", 
+      "type": "bool", 
+      "description": "Czy to jest przebieg testowy?" 
+    }
+  ]
+}

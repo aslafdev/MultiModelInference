@@ -1,0 +1,36 @@
+{
+  "model_id": "stylegan",
+  "name": "StyleGAN Detector",
+  "description": "Klasyfikator binarny wykrywający obrazy StyleGAN",
+  "requires_load": true,
+
+
+  "key_value_title": "Metadane Klasyfikacji",
+  "artifacts_title": "Wizualizacje Grad-CAM",
+
+  "parameters": [
+    {
+      "name": "generate_visualizations",
+      "type": "bool",
+      "default": true,
+      "description": "Czy generować wizualizacje podczas inferencji",
+      "ui": {
+        "widget": "checkbox",
+        "label": "Generate Visualizations"
+      }
+    }
+  ],
+
+  "table_columns": [
+    {
+      "name": "decision",
+      "type": "string",
+      "description": "Werdykt: Real lub Fake"
+    },
+    {
+      "name": "score",
+      "type": "float",
+      "description": "Prawdopodobieństwo autentyczności (Real)"
+    }
+  ]
+}

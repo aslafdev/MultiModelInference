@@ -1,0 +1,97 @@
+storage/
+static/
+odzyskiwanie/
+
+# ===============================
+# Python bytecode / cache
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Virtual environments (uv / venv)
+# ===============================
+.venv/
+.venv*/
+venv/
+env/
+
+# ===============================
+# uv
+# ===============================
+
+
+# ===============================
+# Packaging / build artifacts
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===============================
+# PyTest / coverage
+# ===============================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ===============================
+# Type checkers
+# ===============================
+.mypy_cache/
+.pytype/
+.pyre/
+
+# ===============================
+# Jupyter / IPython
+# ===============================
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+# ===============================
+# Machine learning artifacts
+# ===============================
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+*.npz
+*.npy
+runs/
+wandb/
+mlruns/
+
+# ===============================
+# Logs / runtime files
+# ===============================
+*.log
+logs/
+*.pid
+*.sqlite3
+
+# ===============================
+# IDEs / Editors
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Environment variables / secrets
+# ===============================
+.env
+.env.*
+!.env.example
